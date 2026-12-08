@@ -6,6 +6,15 @@
       <description>Feed for www_csu_nl_nieuws</description>
       
     <item>
+      <title><![CDATA[Gemeente Peel en Maas kiest met CSU voor duurzame en chemiearme schoonmaak]]></title>
+      <link>https://www.csu.nl/nieuws/gemeente-peel-en-maas-kiest-met-csu-voor-duurzame-en-chemiearme-schoonmaak/</link>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
+      
+      <enclosure url="https://www.csu.nl/wp-content/uploads/2026/12/mobileheaderpeelmaas-340x200.png" type="image/jpeg" length="0" />
+      <media:content url="https://www.csu.nl/wp-content/uploads/2026/12/mobileheaderpeelmaas-340x200.png" medium="image" />
+    </item>
+
+    <item>
       <title><![CDATA[CSU zet drones in voor veiligere glas- en gevelreiniging op hoogte]]></title>
       <link>https://www.csu.nl/nieuws/csu-zet-drones-in-voor-veiligere-glas-en-gevelreiniging-op-hoogte/</link>
       <pubDate>Thu, 26 Nov 2026 00:00:00 GMT</pubDate>
@@ -102,15 +111,6 @@
       <description><![CDATA[Duurzaamheid]]></description>
       <enclosure url="https://www.csu.nl/wp-content/uploads/2023/03/Niels-van-Geenhuizen-eerste-Manager-Duurzaamheid-800x500-1-440x350.jpg" type="image/jpeg" length="0" />
       <media:content url="https://www.csu.nl/wp-content/uploads/2023/03/Niels-van-Geenhuizen-eerste-Manager-Duurzaamheid-800x500-1-440x350.jpg" medium="image" />
-    </item>
-
-    <item>
-      <title><![CDATA[CSU roept overheid op oplossingen voor duurzame schoonmaak sneller op te schalen]]></title>
-      <link>https://www.csu.nl/nieuws/csu-roept-overheid-op-oplossingen-voor-duurzame-schoonmaak-sneller-op-te-schalen/</link>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 GMT</pubDate>
-      <description><![CDATA[Duurzaamheid  Persbericht]]></description>
-      <enclosure url="https://www.csu.nl/wp-content/uploads/2026/09/CSU-Sectorkoffer-800x800-1-340x200.jpg" type="image/jpeg" length="0" />
-      <media:content url="https://www.csu.nl/wp-content/uploads/2026/09/CSU-Sectorkoffer-800x800-1-340x200.jpg" medium="image" />
     </item>
     </channel>
   </rss>
